@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full mock (OMR) · CTET Paper II</title>
+<meta name="description" content="A full CTET Paper II mock for the Social Science stream: 150 original questions in booklet order, 150 minutes, OMR answer sheet, section-wise score and explanations.">
+<script src="../assets/js/theme.js"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d58b8'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-weight='700' font-size='18' text-anchor='middle' fill='white'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@200..800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="mock.css">
+</head>
+<body>
+<header class="m-top">
+  <a class="m-back" href="../#/">&larr; <span class="m-back-text">CTET Paper II</span></a>
+  <div class="m-title">Full mock <span class="m-sub">OMR · 150 questions</span></div>
+  <div class="m-top-right">
+    <div class="m-timer" id="timer" hidden aria-live="off"><span class="m-timer-label">Time left</span> <span id="timer-val">2:30:00</span></div>
+    <button class="m-btn m-btn-ghost" id="theme-toggle" type="button" aria-label="Switch light or dark theme">Theme</button>
+  </div>
+</header>
+
+<main id="app" class="m-main">
+  <section class="m-card m-start" id="screen-start">
+    <h1>CTET Paper II: full mock</h1>
+    <p class="m-lead">150 original questions in the real booklet order, for candidates with <strong>Social Studies</strong>, <strong>English as Language I</strong> and <strong>Hindi as Language II</strong>.</p>
+    <div class="m-grid2">
+      <div>
+        <h2>The booklet</h2>
+        <table class="m-table">
+          <tbody>
+            <tr><td>Q1–30</td><td>Part I · Child Development &amp; Pedagogy</td></tr>
+            <tr><td>Q31–90</td><td>Part III · Social Studies (40 content + 20 pedagogy)</td></tr>
+            <tr><td>Q91–120</td><td>Part IV · Language I: English</td></tr>
+            <tr><td>Q121–150</td><td>Part V · Language II: Hindi</td></tr>
+          </tbody>
+        </table>
+        <h2>Marking</h2>
+        <ul>
+          <li>1 mark for each correct answer, <strong>no negative marking</strong>: answer every question.</li>
+          <li>Pass line: <strong>90 of 150</strong> (60%).</li>
+        </ul>
+      </div>
+      <div>
+        <h2>How it works</h2>
+        <ul>
+          <li>Read in the booklet on the left; darken a bubble on the <strong>OMR sheet</strong> on the right (or tap an option).</li>
+          <li>On a phone the OMR sheet opens from the button at the bottom.</li>
+          <li>The real OMR cannot be erased; here you may change a bubble, but practise deciding before you darken.</li>
+          <li>The clock runs for <strong>150 minutes</strong> and submits itself at zero. Your answers are saved in this browser, so you can close the tab and resume.</li>
+          <li>Suggested plan: CDP 25 min → English 25 → Hindi 25 → Social Science 55 → 15 min to check.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="m-actions" id="start-actions"></div>
+  </section>
+
+  <section id="screen-test" hidden>
+    <div class="m-test">
+      <div class="m-booklet">
+        <nav class="m-parts" id="parts" aria-label="Parts of the booklet"></nav>
+        <div id="booklet" class="m-qs"></div>
+        <div class="m-part-nav" id="part-nav"></div>
+      </div>
+      <aside class="m-omr" id="omr" aria-label="OMR answer sheet">
+        <div class="m-omr-head">
+          <strong>OMR answer sheet</strong>
+          <span id="omr-count" class="m-muted">0 / 150</span>
+          <button type="button" class="m-btn m-btn-ghost m-omr-close" id="omr-close" aria-label="Close the OMR sheet">Close</button>
+        </div>
+        <div class="m-omr-grid" id="omr-grid"></div>
+        <div class="m-omr-foot">
+          <button type="button" class="m-btn m-btn-primary" id="btn-submit">Submit the test</button>
+        </div>
+      </aside>
+    </div>
+    <button type="button" class="m-omr-fab m-btn m-btn-primary" id="omr-open" aria-controls="omr" aria-expanded="false">OMR sheet · <span id="fab-count">0/150</span></button>
+  </section>
+
+  <section id="screen-result" hidden></section>
+</main>
+
+<noscript><p style="padding:16px">The mock test needs JavaScript.</p></noscript>
+<script src="../data/questions.js"></script>
+<script src="mock.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "title": "CTET Paper II",
+  "author": "Arshan Ali Khan",
+  "exam": {
+    "first_day": "2026-12-12",
+    "start": "2026-12-12T09:30:00+05:30",
+    "end": "2026-12-12T12:00:00+05:30",
+    "when": "Sat 12 Dec 2026, 9:30 AM",
+    "facts": [
+      ["Exam", "CTET December 2026 (22nd edition), Paper II for classes VI–VIII"],
+      ["Paper II", "Sat 12 Dec 2026, 9:30 AM to 12:00 noon"],
+      ["Reach the centre", "from 7:30 AM; the gate closes at 9:30 AM sharp"],
+      ["Mode", "pen and paper, OMR answer sheet"],
+      ["Paper", "150 MCQs · 150 marks · 2½ hours · no negative marking"],
+      ["Pass mark", "60%, that is 90 of 150"]
+    ]
+  },
+  "nav": [
+    {
+      "title": "Start here",
+      "items": [
+        { "title": "Home", "route": "home" },
+        { "title": "Exam-day checklist", "route": "exam-day", "badge": "Tomorrow" },
+        { "title": "Exam pattern & marks", "route": "exam-pattern" },
+        { "title": "Official syllabus", "route": "syllabus" }
+      ]
+    },
+    {
+      "title": "Past papers & practice",
+      "items": [
+        { "title": "Past-paper analysis", "route": "analysis" },
+        { "title": "Full mock (OMR)", "href": "mock/", "badge": "150 Qs" },
+        { "title": "Past papers & sources", "route": "papers" }
+      ]
+    },
+    { "title": "Sections", "subjects": true }
+  ],
+  "subjects": [
+    { "code": "CDP", "slug": "cdp", "name": "Child Development & Pedagogy", "qs_label": "Q1–30 · 30 marks", "blurb": "Development, Piaget, Vygotsky, Kohlberg, intelligence, inclusion, assessment, learning and motivation." },
+    { "code": "HIS", "slug": "history", "name": "History", "qs_label": "≈13 of Q31–90", "blurb": "NCERT Our Pasts I–III: early societies, Harappans, Mauryas, Sultans, Mughals, Company rule, 1857, reform, national movement." },
+    { "code": "GEO", "slug": "geography", "name": "Geography", "qs_label": "≈13 of Q31–90", "blurb": "Solar system, globe, motions, landforms, air, water, vegetation, resources, agriculture, industries, India." },
+    { "code": "SPL", "slug": "civics", "name": "Social & Political Life", "qs_label": "≈14 of Q31–90", "blurb": "Diversity, local and state government, media, gender, Constitution, Parliament, judiciary, marginalisation." },
+    { "code": "SSP", "slug": "pedagogy", "name": "Social Science Pedagogy", "qs_label": "20 of Q31–90", "blurb": "Nature of social science, classroom processes, critical thinking, sources, projects, evaluation." },
+    { "code": "ENG", "slug": "english", "name": "English (Language I)", "qs_label": "Q91–120 · 30 marks", "blurb": "A prose passage and a poem, plus 15 pedagogy questions: acquisition, methods, skills, assessment." },
+    { "code": "HIN", "slug": "hindi", "name": "Hindi (Language II)", "qs_label": "Q121–150 · 30 marks", "blurb": "दो अपठित गद्यांश और भाषा शिक्षणशास्त्र के 15 प्रश्न: अर्जन, कौशल, व्याकरण, आकलन।" }
+  ]
+}

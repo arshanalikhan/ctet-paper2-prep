@@ -1,0 +1,9 @@
+# Downloaded past papers, admit card and official PDFs: local only, never commit
+raw/
+
+# Editor, OS and tool clutter
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
